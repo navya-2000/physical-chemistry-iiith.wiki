@@ -3,6 +3,8 @@ Welcome to the physical-chemistry-iiith wiki!
 ***
 
 **WEEK OF INTERNSHIP**: 1 week
+***
+
 **ACTIVITIES** :
 1.Have created all the 5 buttons
 1: 'Load Sample'
