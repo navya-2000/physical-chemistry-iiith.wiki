@@ -1,5 +1,7 @@
 Welcome to the physical-chemistry-iiith wiki!
-**STUDENT NAME **:I NAVYA KRUTI
+**STUDENT NAME** :I NAVYA KRUTI
+***
+
 **WEEK OF INTERNSHIP**: 1 week
 **ACTIVITIES** :
 1.Have created all the 5 buttons
